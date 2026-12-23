@@ -11,7 +11,7 @@ I design cloud architectures on AWS and build Android and iOS apps with Flutter.
 
 **Certifications** · AWS Certified Cloud Practitioner · AWS Certified Solutions Architect
 
-- **[Retry-safe expense uploads on AWS](https://github.com/demystik/demystik/tree/codex/aws-expense-sync/aws-expense-sync)** · What happens if a phone loses its connection just after saving an expense? This [draft design](https://github.com/demystik/demystik/pull/1) combines API Gateway, Lambda and DynamoDB to handle retries. Five tests pass locally with a simulated table. No AWS deployment yet.
+- **[Retry-safe expense uploads on AWS](https://github.com/demystik/demystik/tree/main/aws-expense-sync)** · What happens if a phone loses its connection just after saving an expense? This [reference design](https://github.com/demystik/demystik/pull/1) combines API Gateway, Lambda and DynamoDB to handle retries. Five tests pass locally with a simulated table. No AWS deployment yet.
 - **[Load balancing with HAProxy](https://github.com/demystik/alx-system_engineering-devops/blob/main/0x0F-load_balancer/1-install_load_balancer)** · A Linux infrastructure exercise in configuring a load balancer.
 
 ## Flutter projects

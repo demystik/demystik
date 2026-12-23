@@ -1,65 +1,22 @@
-![68747470733a2f2f626c6f672e6269742e61692f77702d636f6e74656e742f75706c6f6164732f323031382f30392f486f772d746f2d456d6265642d4769744875622d47697374732d696e2d596f75722d446f63756d656e74732d426c6f672d42616e6e65722e706e67](https://user-images.githubusercontent.com/105487086/179811633-19c51eb8-eea0-4bc3-863e-ab833a1dff6f.png)
+# Abdrasheed Saoban Olayinka
 
-<h1 align="center">Hi 👋, I'm Thaoban Abdrasheed </h1>
-<h3 align="center">Passionate Flutter Developer, Crafting Digital Magic with Code. 📱👨‍💻</h3>
+**Mobile Software Engineer · Flutter & Dart**  
+Nigeria (UTC+1) · Available for international remote roles
 
-- 🔭 I’m busy pushing boundaries, and expanding possibilities
-- 🌱 I’m currently not learning everything 🤣, my focus is on flutter and python
-- 👯 I’m looking to collaborate with other developers and build amazing stuffs
-- 🥅 2026 Goals: Is to build more projects that will affect life in positive ways, teach and speak in tech events
-- 💬 Ask me about Dart, python and Go
-- 📫 How to reach me: demystiktech@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... "Man is limitless"
+I build Android and iOS apps with Flutter. Over the past four years, I’ve worked on seven published apps, including payment flows, real-time updates and offline access to financial data. I currently work remotely with Twikkie’s UK team.
 
+[LinkedIn](https://www.linkedin.com/in/abdrasheed-thaoban-162097360/) · [Email](mailto:demystiktech@gmail.com)
 
+## Explore my code
 
-<!-- [![](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://mobile.twitter.com/Dethaoban172)
+- **[Spendly](https://github.com/demystik/spendly)** — An expense tracker with category budgets and local storage. Start with the [expense provider](https://github.com/demystik/spendly/blob/main/lib/providers/expense_provider.dart) to see how the app reads expenses from Hive.
+- **[Flutter Design System](https://github.com/demystik/flutter-starter-template)** — Shared colour, typography and spacing rules for light and dark themes. The [button component](https://github.com/demystik/flutter-starter-template/blob/main/lib/core/common/widgets/app_button.dart) handles four variants, loading feedback and disabled states.
+- **[WashSlot](https://github.com/demystik/WashSlot)** — A car wash booking app. Follow the [router](https://github.com/demystik/WashSlot/blob/main/lib/core/routes/app_routes.dart) to see how customers book appointments and operators manage availability.
 
-[![](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/qr/4ZA2N7DCQ4QLK1) -->
+## Published apps
 
-
-
-### 🛠 Tools and Framework
-
-Name | Badges
---- | --- 
-**Design**  |  ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-**Languages**  | ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-**Frameworks, Platforms and Libraries** | ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-**Databases**  |![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-**CI/CD & Hosting**   | ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)  ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-**EDUCATION** | ![Exercism](https://img.shields.io/badge/Exercism-009CAB?style=for-the-badge&logo=exercism&logoColor=white) ![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c) ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=Udemy&logoColor=white) 
-</p> 
-
-
-![](https://komarev.com/ghpvc/?username=demystik)
-
-
-
-
-<h1> Stats. </h1>
-
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=demystik&layout=compact&theme=dark&hide_border=false" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=demystik&show_icons=true&locale=en&theme=onedark" alt="demystik" /></p>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=demystik)](https://git.io/streak-stats)
-
-
-
-
-
-
-
-
-
-<!-- [![Ashutosh's github activity graph](https://activity-graph.herokuapp.com/graph?username=demystik&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=demystik&theme=react)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+| App | My work | Try it |
+| --- | --- | --- |
+| Twikkie | Flutter screens, Firebase sign-in and push notifications | [Android](https://play.google.com/store/apps/details?id=com.twikkie.twikkie) · [iOS](https://apps.apple.com/us/app/twikkie-mobile/id6811970326) |
+| MyVista | Daily budget controls, offline caching and biometric access | [Android](https://play.google.com/store/apps/details?id=com.myvista.app) · [iOS](https://apps.apple.com/us/app/myvista-financial-tracker/id6763378561) |
+| Hanansub | Airtime and utility payments using Riverpod and REST APIs | [Android](https://play.google.com/store/apps/details?id=com.msjdev.hanansub) · [iOS](https://apps.apple.com/us/app/hanansub-data-airtime/id6762010877) |

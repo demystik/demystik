@@ -1,13 +1,20 @@
 # Abdrasheed Saoban Olayinka
 
-**Mobile Software Engineer · Flutter & Dart**  
+**AWS Solutions Architect · Cloud Engineer · Flutter Developer**  
 Nigeria (UTC+1) · Available for international remote roles
 
-I build Android and iOS apps with Flutter. Over the past four years, I’ve worked on seven published apps, including payment flows, real-time updates and offline access to financial data. I currently work remotely with Twikkie’s UK team.
+I design cloud architectures on AWS and build Android and iOS apps with Flutter. Over the past four years, I’ve worked on seven published apps, including payment flows, real-time updates and offline access to financial data. I currently work remotely with Twikkie’s UK team.
 
 [LinkedIn](https://www.linkedin.com/in/abdrasheed-thaoban-162097360/) · [Email](mailto:demystiktech@gmail.com)
 
-## Explore my code
+## AWS and cloud engineering
+
+**Certifications** · AWS Certified Cloud Practitioner · AWS Certified Solutions Architect
+
+- **[Retry-safe expense uploads on AWS](https://github.com/demystik/demystik/tree/codex/aws-expense-sync/aws-expense-sync)** · What happens if a phone loses its connection just after saving an expense? This [draft design](https://github.com/demystik/demystik/pull/1) combines API Gateway, Lambda and DynamoDB to handle retries. Five tests pass locally with a simulated table. No AWS deployment yet.
+- **[Load balancing with HAProxy](https://github.com/demystik/alx-system_engineering-devops/blob/main/0x0F-load_balancer/1-install_load_balancer)** · A Linux infrastructure exercise in configuring a load balancer.
+
+## Flutter projects
 
 - **[Spendly](https://github.com/demystik/spendly)** — An expense tracker with category budgets and local storage. Start with the [expense provider](https://github.com/demystik/spendly/blob/main/lib/providers/expense_provider.dart) to see how the app reads expenses from Hive.
 - **[Flutter Design System](https://github.com/demystik/flutter-starter-template)** — Shared colour, typography and spacing rules for light and dark themes. The [button component](https://github.com/demystik/flutter-starter-template/blob/main/lib/core/common/widgets/app_button.dart) handles four variants, loading feedback and disabled states.
